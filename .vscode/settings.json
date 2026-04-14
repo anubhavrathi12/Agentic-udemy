@@ -1,0 +1,5 @@
+{
+  "python.defaultInterpreterPath": "./agents/.venv/bin/python",
+  "python.analysis.extraPaths": ["./agents"],
+  "jupyter.useNotebookEditor": true
+}
